@@ -10,6 +10,8 @@ import PrivateRouter from "./pages/Ex5/PrivateRouter";
 import Team from "./pages/Ex7/Team";
 import TeamIndex from "./pages/Ex7/TeamIndex";
 import Teams from "./pages/Ex7/Teams";
+import ListProduct from "./pages/Ex10/ListProduct";
+import ProductDetailEx10 from "./pages/Ex10/ProductDeatilEx10";
 
 export default function App() {
   const routers = createBrowserRouter([
@@ -37,6 +39,14 @@ export default function App() {
     {
       path: "/account",
       element: <PrivateRouter element={<Account></Account>}></PrivateRouter>,
+    },
+    {
+      path: "/list-product",
+      element: <ListProduct />,
+    },
+    {
+      path: "/product-e/:id",
+      element: <ProductDetailEx10 />,
     },
     {
       path: "/teams",
